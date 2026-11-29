@@ -1,5 +1,7 @@
 # opencode-freellmapi
 
+[![npm](https://img.shields.io/npm/v/opencode-freellmapi)](https://www.npmjs.com/package/opencode-freellmapi) [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/racstan) [![GitHub Sponsors](https://img.shields.io/github/sponsors/racstan?label=Sponsor&logo=githubsponsors)](https://github.com/sponsors/racstan)
+
 OpenCode plugin that automatically syncs the [FreeLLMApi](https://github.com/tashfeenahmed/freellmapi) model catalog into opencode's model picker at every startup.
 
 Works with both opencode lines:
@@ -23,10 +25,10 @@ If FreeLLMApi is unreachable, rejects the key or returns no models, the plugin d
 Add the plugin to the `plugin` array in `~/.config/opencode/opencode.json`:
 
 ```json
-"plugin": [
-  "opencode-freellmapi@git+https://github.com/racstan/opencode-freellmapi.git"
-]
+"plugin": ["opencode-freellmapi"]
 ```
+
+opencode installs it from npm. To pin a version use `"opencode-freellmapi@0.2.0"`, or to follow the latest code on GitHub use `"opencode-freellmapi@git+https://github.com/racstan/opencode-freellmapi.git"`.
 
 ## Configure
 
@@ -93,6 +95,13 @@ The plugin uses the first value it finds.
 ```bash
 npm test
 ```
+
+## Support
+
+If this plugin saves you time, you can support its development:
+
+- [Buy Me a Coffee](https://buymeacoffee.com/racstan)
+- [GitHub Sponsors](https://github.com/sponsors/racstan)
 
 ## License
 

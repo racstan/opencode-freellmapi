@@ -4,7 +4,12 @@
   "description": "OpenCode plugin: dynamic FreeLLMApi provider/model sync",
   "type": "module",
   "main": "index.js",
-  "files": ["index.js", "lib.js", "README.md", "LICENSE"],
+  "files": [
+    "index.js",
+    "lib.js",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "test": "node --test index.test.js"
   },
@@ -15,8 +20,38 @@
     "ai",
     "llm"
   ],
+  "author": "Rachit Asthana",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/racstan/opencode-freellmapi.git"
+  },
+  "homepage": "https://github.com/racstan/opencode-freellmapi#readme",
+  "bugs": {
+    "url": "https://github.com/racstan/opencode-freellmapi/issues"
+  },
+  "funding": [
+    {
+      "type": "github",
+      "url": "https://github.com/sponsors/racstan"
+    },
+    {
+      "type": "buymeacoffee",
+      "url": "https://buymeacoffee.com/racstan"
+    }
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "peerDependencies": {
     "@opencode-ai/plugin": "*"
+  },
+  "peerDependenciesMeta": {
+    "@opencode-ai/plugin": {
+      "optional": true
+    }
   }
 }
