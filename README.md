@@ -2,6 +2,8 @@
 
 [![npm](https://img.shields.io/npm/v/opencode-freellmapi)](https://www.npmjs.com/package/opencode-freellmapi) [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/racstan) [![GitHub Sponsors](https://img.shields.io/github/sponsors/racstan?label=Sponsor&logo=githubsponsors)](https://github.com/sponsors/racstan)
 
+**npm:** [opencode-freellmapi](https://www.npmjs.com/package/opencode-freellmapi) · **Releases:** [GitHub releases](https://github.com/racstan/opencode-freellmapi/releases)
+
 OpenCode plugin that automatically syncs the [FreeLLMApi](https://github.com/tashfeenahmed/freellmapi) model catalog into opencode's model picker at every startup.
 
 Works with both opencode lines:
@@ -28,7 +30,7 @@ Add the plugin to the `plugin` array in `~/.config/opencode/opencode.json`:
 "plugin": ["opencode-freellmapi"]
 ```
 
-opencode installs it from npm. To pin a version use `"opencode-freellmapi@0.2.0"`, or to follow the latest code on GitHub use `"opencode-freellmapi@git+https://github.com/racstan/opencode-freellmapi.git"`.
+opencode installs it from [npm](https://www.npmjs.com/package/opencode-freellmapi). To pin a version use `"opencode-freellmapi@0.2.0"`, or to follow the latest code on GitHub use `"opencode-freellmapi@git+https://github.com/racstan/opencode-freellmapi.git"`.
 
 ## Configure
 
