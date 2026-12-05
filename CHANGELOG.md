@@ -2,6 +2,12 @@
 
 All notable changes to this project are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+
+- GitHub Actions: CI runs the tests on Node 18 to 24, and tagging `v*` publishes to npm (trusted publishing) and creates the GitHub release.
+
 ## [0.2.1] - 2026-12-05
 
 ### Added

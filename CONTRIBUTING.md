@@ -36,4 +36,10 @@ node --test --test-name-pattern="uses provided context_length" index.test.js
 - Make sure `npm test` passes.
 - Add a line under an `Unreleased` heading in `CHANGELOG.md`.
 
+## Releasing
+
+1. Move the `Unreleased` notes in `CHANGELOG.md` under a new version heading and bump `version` in `package.json`.
+2. Merge to `main`, then tag and push: `git tag -a v1.2.3 -m v1.2.3 && git push origin v1.2.3`.
+3. The **Publish** workflow (`.github/workflows/publish.yml`) checks the tag matches `package.json`, runs the tests, publishes to npm through trusted publishing, and creates the GitHub release from the changelog. To publish a tag that already exists, run the workflow by hand from the Actions tab.
+
 By contributing you agree that your work is released under the [MIT License](LICENSE) and that you follow the [Code of Conduct](CODE_OF_CONDUCT.md).
