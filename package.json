@@ -1,6 +1,6 @@
 {
   "name": "opencode-freellmapi",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "OpenCode plugin: dynamic FreeLLMApi provider/model sync",
   "type": "module",
   "main": "index.js",
@@ -8,6 +8,8 @@
     "index.js",
     "lib.js",
     "README.md",
+    "CHANGELOG.md",
+    "SECURITY.md",
     "LICENSE"
   ],
   "scripts": {

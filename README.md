@@ -30,7 +30,7 @@ Add the plugin to the `plugin` array in `~/.config/opencode/opencode.json`:
 "plugin": ["opencode-freellmapi"]
 ```
 
-opencode installs it from [npm](https://www.npmjs.com/package/opencode-freellmapi). To pin a version use `"opencode-freellmapi@0.2.0"`, or to follow the latest code on GitHub use `"opencode-freellmapi@git+https://github.com/racstan/opencode-freellmapi.git"`.
+opencode installs it from [npm](https://www.npmjs.com/package/opencode-freellmapi). To pin a version use `"opencode-freellmapi@0.2.1"`, or to follow the latest code on GitHub use `"opencode-freellmapi@git+https://github.com/racstan/opencode-freellmapi.git"`.
 
 ## Configure
 
@@ -97,6 +97,10 @@ The plugin uses the first value it finds.
 ```bash
 npm test
 ```
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Changes are listed in [CHANGELOG.md](CHANGELOG.md). Report security problems privately as described in [SECURITY.md](SECURITY.md).
 
 ## Support
 
