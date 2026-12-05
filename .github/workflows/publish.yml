@@ -1,6 +1,6 @@
 # Publishes to npm with trusted publishing (OIDC, no token) and creates the
-# GitHub release. npm's trusted publisher is set to this file name: keep it
-# called publish.yml.
+# GitHub release. npm's trusted publisher is set to this file name and the
+# "npm" environment: keep both.
 name: Publish
 
 on:
@@ -23,6 +23,8 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    # Must match the environment name in npm's trusted publisher settings.
+    environment: npm
     env:
       TAG: ${{ inputs.tag || github.ref_name }}
     steps:

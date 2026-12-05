@@ -11,7 +11,7 @@ An OpenCode plugin (ES module, no dependencies, no build step) that syncs the [F
 - Run all tests: `npm test` (Node's built-in runner: `node --test index.test.js`)
 - Run one test: `node --test --test-name-pattern="uses provided context_length" index.test.js`
 
-There is no lint or build config. CI and npm publishing run on GitHub Actions (`.github/workflows/`); the release steps are in CONTRIBUTING.md, and `publish.yml` must keep that name (npm trusted publisher).
+There is no lint or build config. CI and npm publishing run on GitHub Actions (`.github/workflows/`); the release steps are in CONTRIBUTING.md, and `publish.yml` must keep that name and the `npm` environment (npm trusted publisher).
 
 ## Architecture
 
